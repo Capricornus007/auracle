@@ -31,7 +31,7 @@ endif
 libalpm = dependency('libalpm')
 libcurl = dependency('libcurl')
 libfmt = dependency('fmt')
-libsystemd = dependency('libsystemd')
+libevent = dependency('libevent')
 gtest = declare_dependency(
     dependencies: [
         dependency(
@@ -82,7 +82,7 @@ libaur = declare_dependency(
         src/aur/response.cc src/aur/response.hh
       '''.split(),
             ),
-            dependencies: [abseil, libcurl, libsystemd],
+            dependencies: [abseil, libcurl, libevent],
             include_directories: ['src'],
         ),
     ],
