@@ -9,7 +9,7 @@ jobs:
       image: archlinux
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7.0.1
       - run: build-aux/ci-test plain
 
   # ASAN tests don't work with abseil when it's linked as a shared lib.
